@@ -1,4 +1,4 @@
-# OK Test Automation Framework
+# Test Automation Framework
 
 Java Selenium WebDriver automation framework built with Maven, TestNG, the Page Object Model, and Allure reporting.
 
